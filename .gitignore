@@ -1,0 +1,14 @@
+# 测试照片不进仓库：体积大、含个人隐私
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 实验目录
+test_photos/
+
+# 允许截图进仓库
+!docs/*.png
